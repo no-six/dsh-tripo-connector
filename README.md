@@ -14,12 +14,12 @@ Tripo Studio's MCP server, connected to [DSH](https://github.com/deepseek-ai) wi
 
 ## Install
 
-```bash
-# from a checkout
-dsh plugin install ./dsh-tripo-connector
+Clone this repo, then either
 
-# or point the Plugins page at the directory (bundle install)
-```
+1. **Plugins → Add plugin → local directory**, and pick the checkout, or
+2. `dsh plugin install ./dsh-tripo-connector` in a terminal where `dsh` is on
+   PATH (the desktop app ships the same command; it is just not on PATH by
+   default).
 
 Then open **Plugins → Tripo Studio → Connect**. A browser tab opens, you approve
 in Tripo, and the tab lands on a page that says it worked. The grant is stored in
