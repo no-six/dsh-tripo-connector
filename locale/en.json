@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tripo Studio MCP",
+    "description": "Connects Tripo Studio's remote MCP server so agents can generate 3D models, textures and animations with your own Tripo account, with a sign-in button on the Plugins page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

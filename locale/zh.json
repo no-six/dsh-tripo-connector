@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tripo Studio MCP",
+    "description": "接入 Tripo Studio 的远程 MCP 服务：agent 可以用你自己的 Tripo 账户生成 3D 模型、贴图与动画，登录入口在 Plugins 页。",
+    "detail": "docs/DETAIL.md"
+  }
+}
